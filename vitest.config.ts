@@ -4,10 +4,14 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
+  esbuild: {
+    jsx: "automatic",
+  },
   test: {
     environment: "jsdom",
     globals: true,
-    setupFiles: [],
+    setupFiles: ["./test/setup.ts"],
+    exclude: ["node_modules", "e2e"],
   },
   resolve: {
     alias: {
