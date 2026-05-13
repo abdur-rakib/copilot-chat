@@ -8,9 +8,11 @@
     "start": "next start",
     "lint": "next lint",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@ai-sdk/react": "^3.0.184",
     "@github/models": "^0.0.1-beta.2",
     "ai": "^6.0.182",
     "nanoid": "^5.1.11",
